@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-learning-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Course status](https://img.shields.io/badge/status-in%20progress-F59E0B)](https://github.com/ankitsinghind/FASTAPI)
+[![Course status](https://img.shields.io/badge/status-in%20progress-F59E0B)](https://github.com/ankitsinghind/FastAPI-Resources)
 
 This repository is a structured FastAPI course. Each module introduces one layer of API development, and each lesson includes a runnable example, a focused concept, and a small practice task. The course will grow over time—new modules will be added without changing the learning path that is already here.
 
@@ -73,7 +73,7 @@ This is a hands-on course: reading the example is useful, but typing and testing
 ## Repository map
 
 ```text
-FASTAPI/
+FastAPI-Resources/
 ├── Module_1/
 │   ├── MODULE_GUIDE.md    # Module overview and progress checklist
 │   ├── L1/                # First app and API vocabulary
