@@ -47,17 +47,6 @@ Start with the [course roadmap](#course-roadmap), then open [Module 1](./Module_
 | 05 · Production APIs | Testing, configuration, documentation, deployment, and observability | Coming soon |
 | 06 · Capstone | Build and ship a complete production-style API | Coming soon |
 
-## What you will build
-
-By the end of Module 1, you will be able to:
-
-- create a FastAPI application and run it locally;
-- define clear GET, POST, PUT, and DELETE endpoints;
-- capture path and query parameters with type validation;
-- accept JSON request bodies with Pydantic models;
-- compose nested data models;
-- build a small in-memory Todo API and explore it through automatic docs.
-
 ## Learning loop
 
 Use the same loop for every lesson:
