@@ -1,110 +1,105 @@
-# FastAPI Course
+# FastAPI from First Principles
 
-> Learn to build clear, validated Python APIs with FastAPI, one practical lesson at a time.
+> A practical, project-based course for building clear, validated Python APIs with FastAPI.
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-learning-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Course status](https://img.shields.io/badge/status-in%20progress-F59E0B)](https://github.com/ankitsinghind/FastAPI-Resources)
 
-This repository is a hands-on FastAPI course. Each lesson contains a small,
-runnable example that focuses on one API concept. The examples intentionally
-start simple and become more structured as the course progresses.
+This repository is a structured FastAPI course. Each module introduces one layer of API development, and each lesson includes a runnable example, a focused concept, and a small practice task. The course will grow over time—new modules will be added without changing the learning path that is already here.
 
 ## Start here
 
-### Requirements
+### 1. Check your tools
 
-- Python 3.8 or newer
-- A terminal and a code editor
-- Basic Python knowledge, including functions, dictionaries, and type hints
+- Python **3.8 or newer**
+- A terminal
+- A code editor such as VS Code
+- Basic Python knowledge: functions, lists, dictionaries, and type hints
 
-### Setup
+### 2. Clone and enter the course
 
 ```powershell
-git clone https://github.com/ankitsinghind/FASTAPI.git
-cd FASTAPI
-python -m venv .venv
-.venv\Scripts\Activate.ps1
+git clone https://github.com/ankitsinghind/FastAPI-Resources.git
+cd FastAPI-Resources
+```
+
+### 3. Create an environment and install FastAPI
+
+```powershell
+python -m venv venv
+venv\Scripts\activate
 python -m pip install "fastapi[standard]"
 ```
 
-If PowerShell does not allow activation, run commands with
-`.venv\Scripts\python.exe` instead.
+### 4. Follow the path
 
-### Run a lesson
-
-Every lesson can be run independently:
-
-```powershell
-cd "Module_2\L3"
-uvicorn main:app --reload
-```
-
-Open <http://127.0.0.1:8000/docs> to try the endpoint through FastAPI's
-interactive Swagger UI. Stop the server with `Ctrl+C` before starting another
-lesson.
+Start with the [course roadmap](#course-roadmap), then open [Module 1](./Module_1/MODULE_GUIDE.md). Work through the lessons in order. Every lesson is independent enough to run on its own, but the sequence is intentional.
 
 ## Course roadmap
 
 | Module | Focus | Status |
 | --- | --- | --- |
-| [Module 1 — Foundations](./Module_1/MODULE_GUIDE.md) | Routes, parameters, request bodies, Pydantic, and CRUD | Available |
-| [Module 2 — API behavior](./Module_2/MODULE_GUIDE.md) | Responses, errors, dependencies, and middleware | In progress |
-| [Module 3 — Persistence](./Module_3/MODULE_GUIDE.md) | SQLite, SQLAlchemy, CRUD, and async basics | In progress |
-| [Module 4 — Authentication](./Module_4/MODULE_GUIDE.md) | Password hashing, OAuth2, and JWT | In progress |
-| Module 5 — Production APIs | Testing, deployment and observability | Planned |
-| Module 6 — Capstone | Build and ship a complete API | Planned |
-
-## Module guides
-
-Each module guide links to its lesson guides and describes what to practise:
-
-- [Module 1 — Foundations](./Module_1/MODULE_GUIDE.md): 8 lessons.
-- [Module 2 — API behavior](./Module_2/MODULE_GUIDE.md): 5 lessons.
-- [Module 3 — Persistence](./Module_3/MODULE_GUIDE.md): 4 lessons.
-- [Module 4 — Authentication](./Module_4/MODULE_GUIDE.md): 2 lessons.
-
-Install the extra packages when you reach each module:
-
-Module 3:
-
-```powershell
-python -m pip install sqlalchemy
-```
-
-Module 4:
-
-```powershell
-python -m pip install "python-jose[cryptography]" "passlib[bcrypt]" "python-multipart"
-```
+| [01 · Foundations](./Module_1/MODULE_GUIDE.md) | Routes, parameters, request bodies, Pydantic, and CRUD | **Available** |
+| [02 · API design](./Module_2/MODULE_GUIDE.md) | Response models, status codes, and error handling | **In progress** |
+| 03 · Persistence | SQL databases, SQLModel, migrations, and repository patterns | Coming soon |
+| 04 · Authentication | Users, password hashing, JWT, and permissions | Coming soon |
+| 05 · Production APIs | Testing, configuration, documentation, deployment, and observability | Coming soon |
+| 06 · Capstone | Build and ship a complete production-style API | Coming soon |
 
 ## Learning loop
 
-For each lesson:
+Use the same loop for every lesson:
 
-1. Read the example and identify the route being demonstrated.
-2. Run the application with Uvicorn.
-3. Try both successful and failing requests in `/docs`.
-4. Change one part of the example and observe the response.
-5. Complete a small practice task before moving on.
+1. **Preview** the lesson guide and its outcome.
+2. **Run** the example before changing it.
+3. **Inspect** `/docs` and make a request.
+4. **Modify** one thing and observe the result.
+5. **Complete** the practice task before moving on.
 
-For a module's learning goals and lesson path, see its `MODULE_GUIDE.md`.
+This is a hands-on course: reading the example is useful, but typing and testing the change is where the learning happens.
 
-## Repository layout
+## Repository map
 
 ```text
-FASTAPI/
-├── Module_1/              # Foundations
-│   ├── MODULE_GUIDE.md
-│   └── L1/ ... L8/
-├── Module_2/              # API design
-│   ├── MODULE_GUIDE.md
-│   └── L1/ ... L5/
-├── Module_3/              # Persistence
-│   ├── MODULE_GUIDE.md
-│   └── L1/ ... L4/
-├── Module_4/              # Authentication
-│   ├── MODULE_GUIDE.md
-│   ├── L1/                # JWT basics
-│   └── L2/                # Password hashing and OAuth2
-└── README.md              # Quick start and course overview
+FastAPI-Resources/
+├── Module_1/
+│   ├── MODULE_GUIDE.md    # Module overview and progress checklist
+│   ├── L1/                # First app and API vocabulary
+│   ├── L2/                # Multiple routes
+│   ├── L3/                # Path parameters
+│   ├── L4/                # Query parameters
+│   ├── L5/                # Request bodies and Pydantic
+│   ├── L6/                # Nested models and validation
+│   ├── L7/                # CRUD Todo API
+│   └── L8/                # Combined path, query, and body parameters
+├── README.md              # Quick course overview
 ```
+
+Each lesson folder contains the runnable Python example. Lesson notes live beside the example so that the code and explanation stay together.
+
+## Running a lesson
+
+Open a lesson folder, then start its `main.py`:
+
+```powershell
+cd "Module_1\L1"
+uvicorn main:app --reload
+```
+
+Open <http://127.0.0.1:8000/docs> to use Swagger UI. Stop the server with `Ctrl+C` before starting another lesson. Replace `L1` with the lesson you want to practise. Each lesson's `LESSON_GUIDE.md` explains its goal and practice task.
+
+## Progress checklist
+
+**1 of 6 modules complete** · **Currently in progress: Module 2 — API design**
+
+- [x] **Complete** · [Module 1 — Foundations](./Module_1/MODULE_GUIDE.md)
+- [ ] **In progress** · [Module 2 — API design](./Module_2/MODULE_GUIDE.md)
+- [ ] **Coming soon** · Module 3 — Persistence
+- [ ] **Coming soon** · Module 4 — Authentication
+- [ ] **Coming soon** · Module 5 — Production APIs
+- [ ] **Coming soon** · Module 6 — Capstone
+
+## Course standards
+
+Examples favour clarity over cleverness. As the course advances, examples will evolve toward production practices such as typed response models, explicit HTTP errors, tests, environment-based configuration, and a database. Earlier lessons intentionally keep infrastructure small so the underlying FastAPI concepts remain visible.

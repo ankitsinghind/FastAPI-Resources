@@ -13,7 +13,7 @@ python -m venv .venv
 Activate it in PowerShell:
 
 ```powershell
-.venv\Scripts\Activate
+.venv\Scripts\Activate.ps1
 ```
 
 Install FastAPI and its standard command-line tools:
@@ -25,7 +25,7 @@ python -m pip install "fastapi[standard]"
 Move into a lesson folder and start its application:
 
 ```powershell
-cd "Module 1\L1"
+cd "Module_1\L1"
 uvicorn main:app --reload
 ```
 
