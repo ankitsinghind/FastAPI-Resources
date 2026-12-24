@@ -94,8 +94,8 @@ Open <http://127.0.0.1:8000/docs> to use Swagger UI. Stop the server with `Ctrl+
 **1 of 6 modules complete** · **Currently in progress: Module 2 — API design**
 
 - [x] **Complete** · [Module 1 — Foundations](./Module_1/MODULE_GUIDE.md)
-- [ ] **In progress** · [Module 2 — API design](./Module_2/MODULE_GUIDE.md)
-- [ ] **Coming soon** · Module 3 — Persistence
+- [x] **Complete** · [Module 2 — API design](./Module_2/MODULE_GUIDE.md)
+- [ ] **In Process** · Module 3 — Persistence
 - [ ] **Coming soon** · Module 4 — Authentication
 - [ ] **Coming soon** · Module 5 — Production APIs
 - [ ] **Coming soon** · Module 6 — Capstone
