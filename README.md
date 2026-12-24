@@ -94,17 +94,6 @@ uvicorn main:app --reload
 
 Open <http://127.0.0.1:8000/docs> to use Swagger UI. Stop the server with `Ctrl+C` before starting another lesson. Replace `L1` with the lesson you want to practise. Each lesson's `LESSON_GUIDE.md` explains its goal and practice task.
 
-## Progress checklist
-
-**2 of 6 modules complete** · **Currently in progress: Module 3 — Persistence**
-
-- [x] **Complete** · [Module 1 — Foundations](./Module_1/MODULE_GUIDE.md)
-- [x] **Complete** · [Module 2 — API behavior and reuse](./Module_2/MODULE_GUIDE.md)
-- [ ] **In progress** · [Module 3 — Persistence](./Module_3/)
-- [ ] **Coming soon** · Module 4 — Authentication
-- [ ] **Coming soon** · Module 5 — Production APIs
-- [ ] **Coming soon** · Module 6 — Capstone
-
 ## Course standards
 
 Examples favour clarity over cleverness. As the course advances, examples will evolve toward production practices such as typed response models, explicit HTTP errors, tests, environment-based configuration, and a database. Earlier lessons intentionally keep infrastructure small so the underlying FastAPI concepts remain visible.
