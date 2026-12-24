@@ -41,8 +41,8 @@ Start with the [course roadmap](#course-roadmap), then open [Module 1](./Module_
 | Module | Focus | Status |
 | --- | --- | --- |
 | [01 · Foundations](./Module_1/MODULE_GUIDE.md) | Routes, parameters, request bodies, Pydantic, and CRUD | **Available** |
-| [02 · API design](./Module_2/MODULE_GUIDE.md) | Response models, status codes, and error handling | **In progress** |
-| 03 · Persistence | SQL databases, SQLModel, migrations, and repository patterns | Coming soon |
+| [02 · API behavior and reuse](./Module_2/MODULE_GUIDE.md) | Response models, status codes, exception handling, dependencies, and middleware | **Available** |
+| [03 · Persistence](./Module_3/) | SQL databases, SQLModel, migrations, and repository patterns | **In progress** |
 | 04 · Authentication | Users, password hashing, JWT, and permissions | Coming soon |
 | 05 · Production APIs | Testing, configuration, documentation, deployment, and observability | Coming soon |
 | 06 · Capstone | Build and ship a complete production-style API | Coming soon |
@@ -73,6 +73,11 @@ FastAPI-Resources/
 │   ├── L6/                # Nested models and validation
 │   ├── L7/                # CRUD Todo API
 │   └── L8/                # Combined path, query, and body parameters
+├── Module_2/
+│   ├── MODULE_GUIDE.md    # API behavior and reuse
+│   └── L1–L5/             # Response models through middleware
+├── Module_3/
+│   └── L1–L2/             # Persistence lessons in progress
 ├── README.md              # Quick course overview
 ```
 
@@ -91,11 +96,11 @@ Open <http://127.0.0.1:8000/docs> to use Swagger UI. Stop the server with `Ctrl+
 
 ## Progress checklist
 
-**1 of 6 modules complete** · **Currently in progress: Module 2 — API design**
+**2 of 6 modules complete** · **Currently in progress: Module 3 — Persistence**
 
 - [x] **Complete** · [Module 1 — Foundations](./Module_1/MODULE_GUIDE.md)
-- [x] **Complete** · [Module 2 — API design](./Module_2/MODULE_GUIDE.md)
-- [ ] **In Process** · Module 3 — Persistence
+- [x] **Complete** · [Module 2 — API behavior and reuse](./Module_2/MODULE_GUIDE.md)
+- [ ] **In progress** · [Module 3 — Persistence](./Module_3/)
 - [ ] **Coming soon** · Module 4 — Authentication
 - [ ] **Coming soon** · Module 5 — Production APIs
 - [ ] **Coming soon** · Module 6 — Capstone
