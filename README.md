@@ -42,7 +42,7 @@ Start with the [course roadmap](#course-roadmap), then open [Module 1](./Module_
 | --- | --- | --- |
 | [01 · Foundations](./Module_1/MODULE_GUIDE.md) | Routes, parameters, request bodies, Pydantic, and CRUD | **Available** |
 | [02 · API behavior and reuse](./Module_2/MODULE_GUIDE.md) | Response models, status codes, exception handling, dependencies, and middleware | **Available** |
-| [03 · Persistence](./Module_3/) | SQL databases, SQLModel, migrations, and repository patterns | **In progress** |
+| [03 · Persistence](./Module_3/MODULE_GUIDE.md) | SQLite, SQLAlchemy sessions, database CRUD, and async basics | **Available** |
 | 04 · Authentication | Users, password hashing, JWT, and permissions | Coming soon |
 | 05 · Production APIs | Testing, configuration, documentation, deployment, and observability | Coming soon |
 | 06 · Capstone | Build and ship a complete production-style API | Coming soon |
@@ -77,7 +77,8 @@ FastAPI-Resources/
 │   ├── MODULE_GUIDE.md    # API behavior and reuse
 │   └── L1–L5/             # Response models through middleware
 ├── Module_3/
-│   └── L1–L2/             # Persistence lessons in progress
+│   ├── MODULE_GUIDE.md    # Persistence module overview and progress checklist
+│   └── L1–L4/             # SQLite through async basics
 ├── README.md              # Quick course overview
 ```
 
