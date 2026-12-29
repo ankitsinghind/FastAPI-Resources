@@ -1,32 +1,30 @@
 # FastAPI from First Principles
 
-> A structured, project-based course for building reliable, maintainable APIs with FastAPI.
+> A practical, project-based course for building clear, validated Python APIs with FastAPI.
 
-[![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Course-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![Status](https://img.shields.io/badge/status-In%20progress-F59E0B)](https://github.com/ankitsinghind/FastAPI-Resources)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-learning-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![Course status](https://img.shields.io/badge/status-in%20progress-F59E0B)](https://github.com/ankitsinghind/FastAPI-Resources)
 
-Build your understanding of FastAPI through clear explanations and runnable examples. Each module develops one essential area of API design, combining a concise concept, a working implementation, and a focused practice task.
+This repository is a structured FastAPI course. Each module introduces one layer of API development, and each lesson includes a runnable example, a focused concept, and a small practice task. The course will grow over time—new modules will be added without changing the learning path that is already here.
 
-The course is designed to grow with the learner. New modules will be added as the roadmap expands, while the existing learning sequence remains stable and easy to follow.
+## Start here
 
-## Getting Started
+### 1. Check your tools
 
-### 1. Prepare your environment
-
-- Python 3.8 or later
+- Python **3.8 or newer**
 - A terminal
-- A code editor, such as VS Code
-- Basic familiarity with Python functions, lists, dictionaries, and type hints
+- A code editor such as VS Code
+- Basic Python knowledge: functions, lists, dictionaries, and type hints
 
-### 2. Clone the repository
+### 2. Clone and enter the course
 
 ```powershell
 git clone https://github.com/ankitsinghind/FastAPI-Resources.git
 cd FastAPI-Resources
 ```
 
-### 3. Create a virtual environment and install FastAPI
+### 3. Create an environment and install FastAPI
 
 ```powershell
 python -m venv venv
@@ -34,8 +32,69 @@ venv\Scripts\activate
 python -m pip install "fastapi[standard]"
 ```
 
-### 4. Begin the course
+### 4. Follow the path
 
-Follow the [course roadmap](#course-roadmap), then start with [Module 1](./Module_1/MODULE_GUIDE.md). Complete the modules in sequence: the lessons are independently runnable, but the progression is intentionally structured to build concepts step by step.
+Start with the [course roadmap](#course-roadmap), then open [Module 1](./Module_1/MODULE_GUIDE.md). Work through the lessons in order. Every lesson is independent enough to run on its own, but the sequence is intentional.
 
 ## Course roadmap
+
+| Module | Focus | Status |
+| --- | --- | --- |
+| [01 · Foundations](./Module_1/MODULE_GUIDE.md) | Routes, parameters, request bodies, Pydantic, and CRUD | **Available** |
+| [02 · API behavior and reuse](./Module_2/MODULE_GUIDE.md) | Response models, status codes, exception handling, dependencies, and middleware | **Available** |
+| [03 · Persistence](./Module_3/MODULE_GUIDE.md) | SQLite, SQLAlchemy sessions, database CRUD, and async basics | **Available** |
+| [04 · Authentication and API utilities](./Module_4/MODULE_GUIDE.md) | JWT authentication, file uploads, CORS, and environment variables | **Available** |
+| 05 · Production APIs | Testing, configuration, documentation, deployment, and observability | Coming soon |
+| 06 · Capstone | Build and ship a complete production-style API | Coming soon |
+
+## Learning loop
+
+Use the same loop for every lesson:
+
+1. **Preview** the lesson guide and its outcome.
+2. **Run** the example before changing it.
+3. **Inspect** `/docs` and make a request.
+4. **Modify** one thing and observe the result.
+5. **Complete** the practice task before moving on.
+
+This is a hands-on course: reading the example is useful, but typing and testing the change is where the learning happens.
+
+## Repository map
+
+```text
+FastAPI-Resources/
+├── Module_1/
+│   ├── MODULE_GUIDE.md    # Module overview and progress checklist
+│   ├── L1/                # First app and API vocabulary
+│   ├── L2/                # Multiple routes
+│   ├── L3/                # Path parameters
+│   ├── L4/                # Query parameters
+│   ├── L5/                # Request bodies and Pydantic
+│   ├── L6/                # Nested models and validation
+│   ├── L7/                # CRUD Todo API
+│   └── L8/                # Combined path, query, and body parameters
+├── Module_2/
+│   ├── MODULE_GUIDE.md    # API behavior and reuse
+│   └── L1–L5/             # Response models through middleware
+├── Module_3/
+│   ├── MODULE_GUIDE.md    # Persistence module overview and progress checklist
+│   └── L1–L4/             # SQLite through async basics
+├── README.md              # Quick course overview
+```
+
+Each lesson folder contains the runnable Python example. Lesson notes live beside the example so that the code and explanation stay together.
+
+## Running a lesson
+
+Open a lesson folder, then start its `main.py`:
+
+```powershell
+cd "Module_1\L1"
+uvicorn main:app --reload
+```
+
+Open <http://127.0.0.1:8000/docs> to use Swagger UI. Stop the server with `Ctrl+C` before starting another lesson. Replace `L1` with the lesson you want to practise. Each lesson's `LESSON_GUIDE.md` explains its goal and practice task.
+
+## Course standards
+
+Examples favour clarity over cleverness. As the course advances, examples will evolve toward production practices such as typed response models, explicit HTTP errors, tests, environment-based configuration, and a database. Earlier lessons intentionally keep infrastructure small so the underlying FastAPI concepts remain visible.
